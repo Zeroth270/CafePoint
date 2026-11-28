@@ -1,0 +1,331 @@
+
+# =====================================================
+# CafeIdea - Global Git Ignore
+# React + Vite + Spring Boot + MySQL + Docker
+# =====================================================
+
+
+# =====================================================
+# 1. ENVIRONMENT VARIABLES & CONFIGURATION SECRETS
+# =====================================================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Local configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# Local overrides
+docker-compose.override.yml
+*.local
+*.secret
+*.secrets
+
+
+# =====================================================
+# 2. API KEYS, TOKENS & CREDENTIALS
+# =====================================================
+
+# API keys
+*api_key*
+*api-key*
+*apikey*
+*api_secret*
+*api-secret*
+*api_credentials*
+
+# Access tokens
+*access_token*
+*access-token*
+*refresh_token*
+*refresh-token*
+*auth_token*
+*auth-token*
+
+# Authentication secrets
+*client_secret*
+*client-secret*
+*jwt_secret*
+*jwt-secret*
+*encryption_key*
+*encryption-key*
+
+# Credentials
+*credentials*
+*credential*
+*password*
+*passwd*
+*secret_key*
+*secret-key*
+*private_key*
+*private-key*
+
+
+# =====================================================
+# 3. PAYMENT GATEWAY SECRETS (RAZORPAY / OTHERS)
+# =====================================================
+
+# Razorpay
+razorpay*
+*razorpay*
+*RAZORPAY*
+
+# Payment gateway keys
+*payment_key*
+*payment-key*
+*payment_secret*
+*payment-secret*
+*stripe_secret*
+*stripe-secret*
+*cashfree_secret*
+*cashfree-secret*
+
+# Webhook secrets
+*webhook_secret*
+*webhook-secret*
+*webhook_key*
+*webhook-key*
+
+
+# =====================================================
+# 4. PRIVATE KEYS & CERTIFICATES
+# =====================================================
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+
+# SSH private keys
+id_rsa
+id_ed25519
+id_ecdsa
+*.ppk
+
+# SSL certificates and private material
+private/
+certificates/
+certs/
+
+
+# =====================================================
+# 5. CLOUD & THIRD-PARTY CREDENTIALS
+# =====================================================
+
+# Google / Firebase
+*firebase-adminsdk*.json
+*service-account*.json
+*google-credentials*.json
+google-services.json
+GoogleService-Info.plist
+
+# AWS
+.aws/
+aws-credentials
+
+# Azure
+.azure/
+
+# GCP
+.gcloud/
+
+# Other cloud credentials
+cloud-credentials/
+service-accounts/
+
+
+# =====================================================
+# 6. DATABASE & PERSONAL DATA
+# =====================================================
+
+# Database dumps and backups
+*.sql.bak
+*.dump
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+
+# Local database files
+mysql-data/
+mysql/
+data/
+database-data/
+db-data/
+
+# Personal data and exports
+personal-data/
+private-data/
+user-data/
+customer-data/
+exports/
+backups/
+
+# Database local configurations
+database.local.*
+db.local.*
+
+
+# =====================================================
+# 7. FRONTEND - REACT / VITE / NODE.JS
+# =====================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Cache
+frontend/.cache/
+.npm/
+.eslintcache
+.parcel-cache/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# =====================================================
+# 8. BACKEND - JAVA / SPRING BOOT / MAVEN
+# =====================================================
+
+# Maven build
+backend/target/
+**/target/
+
+# Gradle build
+.gradle/
+build/
+**/build/
+
+# Compiled Java
+*.class
+*.jar
+*.war
+*.ear
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Spring logs
+spring.log
+*.log
+logs/
+
+
+# =====================================================
+# 9. DOCKER & CONTAINER FILES
+# =====================================================
+
+# Docker local data
+.docker/
+docker-data/
+docker-volumes/
+
+# Container runtime files
+*.pid
+
+
+# =====================================================
+# 10. IDE & EDITOR
+# =====================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+
+
+# =====================================================
+# 11. OPERATING SYSTEM FILES
+# =====================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+
+# =====================================================
+# 12. TEMPORARY & GENERATED FILES
+# =====================================================
+
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+
+temp/
+tmp/
+.cache/
+
+
+# =====================================================
+# 13. PERSONAL DOCUMENTS & LOCAL UPLOADS
+# =====================================================
+
+*.personal
+*.private
+
+uploads/
+user-uploads/
+local-uploads/
+
+# Personal notes
+private-notes/
+personal-notes/

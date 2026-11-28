@@ -1,0 +1,25 @@
+so mere pass ek idea he, jo bhi restraunt ya cafe hote unke liye
+basically idea aisa he - hum ek software build karenge restrarunt 
+and cafes ke liye jo  point base honga, eg. jab koi restarunt me khana kahne ayenga to vo apane phone se qr scan kar sakta he khuch bhi khane ke chijj order kar ne ke liye
+
+Imp point: sab se phale usee khud ke phone number ko register karna honga ussey usek record save honge
+
+main idea : jab bhi vo khuch uss(this) software se khuch order karenga ussey khuch points milenge like agar us ne 250rs ka sandwhich order kiya to uske credit accpuunt me 25 ponits add honge, yee sab points, gara uske point ek theshold tak phoch gaye eg. 250 point so vo unn point se khuch bhi buy kar sakta  hevase hi restaurant or cafe ko bhi isme fayda hoga vo log is iske madat se 
+
+vo points vaha he use ho sakte he jo restraunt se usne vo point collect kiye he, vo restarunt1 ke point restarunt2 me use nai kar sakta,, jo bhi restarunt ye software use karenga uske point alsg allot honge eg.restarunt1 ke point srif vaha he use ho sakte he 
+
+more features- user(jo khuch khane aaya he) vo ye softwware me sabhi dish ke price and ingredient ridedekh sakta  he,or jab user oreder karenga to vo order kitchen me show honga, jissey chef dekh sakte he order list and tabel number and user bhi dekh sakta he uss ne kya kya order kya he and ussey vo bill pay form any upi and bill ko download kar saktaas pdf.
+
+issem ek pro subscription bhi rakh sakte he - agar kisi restaurant home dilivery kar saktato vo pro subscription le sakte he  he, jisme uss restarunt ko onlie order bhi recived honge and point system issem bhi same rahenga.
+
+
+isme basically teen subscription model honge:
+1-vor small vendors and small cafe, jime vo vendors apane shop ko register kar sakte he or user ussey point gain kar sakte he
+2-restraunt and cafe, vaha restraunt ke table me he qr aval9ble rehega but ye subscription me cafe owner online home delivery order recive nai kar payenge 
+3-iss subscription ko jo bhi restraunt lenga vo online home delivey order recived kar sakta he
+
+harr subcription ke price alag alag  - jisme sabse saste me small vendor and small cafe, restraunt and cafe, third is premium most expensive honge
+
+use react for frontend and for backend use springboot and for datatbase use mysql
+
+Note : dont make i tthat look like vibe coded 

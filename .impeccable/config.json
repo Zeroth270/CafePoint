@@ -1,0 +1,21 @@
+{
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-11-27T17:41:22.287Z",
+        "reason": "user confirmed: required by user design system spec (Body and UI: Inter)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-11-27T17:41:22.574Z",
+        "reason": "user confirmed: required by user design system spec (Headings: Plus Jakarta Sans)"
+      }
+    ]
+  }
+}
