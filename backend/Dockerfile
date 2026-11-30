@@ -1,18 +1,14 @@
-# Build stage
-FROM maven:3.9.9-eclipse-temurin-21 AS build
+FROM python:3.12-slim
+
 WORKDIR /app
 
-COPY pom.xml .
-RUN mvn dependency:go-offline -B
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
 
-COPY src ./src
-RUN mvn clean package -DskipTests -B
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-# Runtime stage
-FROM eclipse-temurin:21-jre-alpine
-WORKDIR /app
-
-COPY --from=build /app/target/*.jar app.jar
+COPY . .
 
 EXPOSE 8080
-ENTRYPOINT ["java", "-Djava.security.egd=file:/dev/./urandom", "-jar", "app.jar"]
+CMD ["sh", "-c", "uvicorn main:app --host 0.0.0.0 --port ${PORT:-8080}"]
