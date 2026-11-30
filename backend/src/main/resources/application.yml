@@ -4,9 +4,9 @@ spring:
     name: cafeidea-backend
 
   datasource:
-    url: jdbc:mysql://localhost:3308/cafeidea?useSSL=false&serverTimezone=Asia/Kolkata&allowPublicKeyRetrieval=true
-    username: cafeidea
-    password: cafeidea@123
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3308/cafeidea?useSSL=false&serverTimezone=Asia/Kolkata&allowPublicKeyRetrieval=true}
+    username: ${SPRING_DATASOURCE_USERNAME:cafeidea}
+    password: ${SPRING_DATASOURCE_PASSWORD:cafeidea@123}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -19,7 +19,7 @@ spring:
         format_sql: true
 
 server:
-  port: 8080
+  port: ${PORT:8080}
   servlet:
     context-path: /api
 
