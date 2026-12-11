@@ -25,6 +25,9 @@ logger = logging.getLogger("cafepoint.auth")
 
 @router.post("/register", response_model=AuthResponse)
 def register(req: RegisterRequest, db: Session = Depends(get_db)) -> AuthResponse:
+    if req.role == UserRole.ADMIN:
+        raise UnauthorizedError("Admin registration is not allowed.")
+
     normalized_email = req.email.strip().lower()
     if db.query(User).filter(User.email == normalized_email).first():
         raise BusinessError("An account with this email already exists.")

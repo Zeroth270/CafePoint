@@ -89,6 +89,8 @@ export default function LoginPage() {
     setRole(demo.role);
   };
 
+  const visibleRoles = mode === 'register' ? ROLES.filter((r) => r.value !== 'ADMIN') : ROLES;
+
   return (
     <div className="min-h-screen bg-[var(--bg-page)] flex items-center justify-center px-4 py-12">
       <div className="w-full max-w-md bg-[var(--surface)] rounded-[28px] p-8 shadow-resting space-y-6">
@@ -109,7 +111,13 @@ export default function LoginPage() {
             { value: 'register', label: 'Register' },
           ]}
           value={mode}
-          onChange={(val) => { setMode(val); setErrorMsg(''); }}
+          onChange={(val) => {
+            setMode(val);
+            setErrorMsg('');
+            if (val === 'register' && role === 'ADMIN') {
+              setRole('CUSTOMER');
+            }
+          }}
         />
 
         <form onSubmit={handleSubmit} className="space-y-4">
@@ -163,8 +171,8 @@ export default function LoginPage() {
 
           <div>
             <span className="block text-[13px] font-semibold text-[var(--ink)] mb-2">Role</span>
-            <div className="grid grid-cols-3 gap-2">
-              {ROLES.map((r) => {
+            <div className={`grid gap-2 ${visibleRoles.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+              {visibleRoles.map((r) => {
                 const active = role === r.value;
                 return (
                   <button

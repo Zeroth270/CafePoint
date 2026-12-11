@@ -63,7 +63,8 @@ docker compose up -d
 
 ```bash
 cd backend
-mvn spring-boot:run
+.\.venv\Scripts\Activate.ps1
+uvicorn main:app --reload --port 8080
 ```
 
 API available at: `http://localhost:8080/api`

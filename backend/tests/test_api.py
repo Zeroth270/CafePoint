@@ -69,6 +69,18 @@ def test_auth_login_and_register(client: TestClient):
     assert body["isNewUser"] is True
     assert body["token"]
 
+    # Admin self-registration is blocked
+    admin_reg = client.post(
+        "/api/auth/register",
+        json={
+            "name": "Fake Admin",
+            "email": "fakeadmin@cafepoint.in",
+            "password": "password123",
+            "role": "ADMIN",
+        },
+    )
+    assert admin_reg.status_code == 403
+
 
 def test_restaurants_and_menu_public_and_owner(client: TestClient):
     res = client.get("/api/restaurants")
